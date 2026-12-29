@@ -1,0 +1,11 @@
+{
+  "country": "Exampleland",
+  "area": "Sample City",
+  "niche": "dental",
+  "lead_count": 3,
+  "channel": "email",
+  "language": "English",
+  "followup_days": 5,
+  "max_followups": 2,
+  "exclude": []
+}

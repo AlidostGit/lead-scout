@@ -1,0 +1,33 @@
+{
+  "id": "L001",
+  "reject": "",
+  "type": "Independent",
+  "website": "",
+  "phone": "",
+  "email": "hello@example.com",
+  "problems": [
+    {
+      "type": "No website found",
+      "severity": "major",
+      "status": "Verified",
+      "seen": "Listing, name, phone and social searches found no site",
+      "source": "https://example.com/listing",
+      "checked": "2026-12-29"
+    },
+    {
+      "type": "Bad reviews (tech or management)",
+      "severity": "major",
+      "status": "Verified",
+      "seen": "Several reviewers report unanswered calls",
+      "source": "https://example.com/listing",
+      "checked": "2026-12-29"
+    }
+  ],
+  "active": 25,
+  "active_reason": "Demo reason",
+  "fit": 25,
+  "fit_reason": "Demo reason",
+  "contact": 25,
+  "contact_reason": "Demo reason",
+  "suggested_service": "Website with online booking"
+}

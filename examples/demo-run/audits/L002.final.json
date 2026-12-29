@@ -1,0 +1,33 @@
+{
+  "id": "L002",
+  "reject": "",
+  "type": "Franchise",
+  "website": "https://example.com",
+  "phone": "",
+  "email": "",
+  "problems": [
+    {
+      "type": "No online booking or enquiry",
+      "severity": "major",
+      "status": "Verified",
+      "seen": "Home and contact pages offer phone only",
+      "source": "https://example.com/listing",
+      "checked": "2026-12-29"
+    },
+    {
+      "type": "Bad reviews (tech or management)",
+      "severity": "minor",
+      "status": "Isolated complaint",
+      "seen": "One reviewer reports a lost booking",
+      "source": "https://example.com/listing",
+      "checked": "2026-12-29"
+    }
+  ],
+  "active": 10,
+  "active_reason": "Demo reason",
+  "fit": 18,
+  "fit_reason": "Demo reason",
+  "contact": 18,
+  "contact_reason": "Demo reason",
+  "suggested_service": "Website with online booking"
+}

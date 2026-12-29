@@ -1,0 +1,25 @@
+{
+  "id": "L003",
+  "reject": "",
+  "type": "Chain",
+  "website": "",
+  "phone": "",
+  "email": "",
+  "problems": [
+    {
+      "type": "Weak Google or social presence",
+      "severity": "minor",
+      "status": "Verified",
+      "seen": "Profile has no opening hours",
+      "source": "https://example.com/listing",
+      "checked": "2026-12-29"
+    }
+  ],
+  "active": 10,
+  "active_reason": "Demo reason",
+  "fit": 10,
+  "fit_reason": "Demo reason",
+  "contact": 10,
+  "contact_reason": "Demo reason",
+  "suggested_service": "Website with online booking"
+}

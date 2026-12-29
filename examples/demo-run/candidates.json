@@ -1,0 +1,42 @@
+[
+  {
+    "id": "L001",
+    "business": "Demo Dental One",
+    "area": "Sample City",
+    "address": "1 Example Street",
+    "website": "",
+    "phone": "+1 555 0101",
+    "email": "",
+    "source": "https://example.com/listing"
+  },
+  {
+    "id": "L002",
+    "business": "Demo Smiles Two",
+    "area": "Sample City",
+    "address": "2 Example Street",
+    "website": "",
+    "phone": "+1 555 0102",
+    "email": "",
+    "source": "https://example.com/listing"
+  },
+  {
+    "id": "L003",
+    "business": "Demo Family Dental Three",
+    "area": "Sample City",
+    "address": "3 Example Street",
+    "website": "",
+    "phone": "+1 555 0103",
+    "email": "",
+    "source": "https://example.com/listing"
+  },
+  {
+    "id": "L004",
+    "business": "Demo Closed Clinic",
+    "area": "Sample City",
+    "address": "4 Example Street",
+    "website": "",
+    "phone": "+1 555 0104",
+    "email": "",
+    "source": "https://example.com/listing"
+  }
+]

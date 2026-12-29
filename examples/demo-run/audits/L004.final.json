@@ -1,0 +1,16 @@
+{
+  "id": "L004",
+  "reject": "Listing says permanently closed",
+  "type": "Independent",
+  "website": "",
+  "phone": "",
+  "email": "",
+  "problems": [],
+  "active": 0,
+  "active_reason": "Demo reason",
+  "fit": 0,
+  "fit_reason": "Demo reason",
+  "contact": 0,
+  "contact_reason": "Demo reason",
+  "suggested_service": "Website with online booking"
+}
