@@ -4,7 +4,9 @@
       "WebSearch",
       "WebFetch",
       "Bash(.venv/bin/python scripts/check_site.py:*)",
-      "Bash(.venv/bin/python scripts/workbook.py:*)"
+      "Bash(.venv/bin/python scripts/workbook.py:*)",
+      "Bash(.venv/Scripts/python.exe scripts/check_site.py:*)",
+      "Bash(.venv/Scripts/python.exe scripts/workbook.py:*)"
     ]
   }
 }
