@@ -38,6 +38,7 @@ flowchart LR
 
 - Claude Code, with a plan or API key that can run it
 - Python 3.9 or later
+- On Windows, [Git for Windows](https://git-scm.com/downloads/win). Its Git Bash runs the scripts.
 
 ## Setup
 
@@ -73,10 +74,10 @@ All businesses in the demo are made up.
 ```bash
 mkdir -p runs
 cp -R examples/demo-run runs/demo
-.venv/bin/python scripts/workbook.py build runs/demo
+bash scripts/run.sh workbook.py build runs/demo
 ```
 
-On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
+On Windows, run these in Git Bash.
 
 ## Before you use it
 
@@ -88,7 +89,7 @@ On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
 
 ## Status
 
-The Excel step is tested on Linux with the demo data. A Chrome extension version is planned.
+The Excel step is tested on Linux and Windows with the demo data. A Chrome extension version is planned.
 
 ## License
 

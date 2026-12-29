@@ -37,17 +37,17 @@ Formats are in `docs/formats.md`. Lead IDs never change within a run.
 
 ## Scripts
 
-Always run from the project folder. On Windows, use `.venv/Scripts/python.exe` wherever these instructions or an agent file say `.venv/bin/python`:
+Always run from the project folder. `run.sh` finds the right Python on Mac, Linux and Windows:
 
 ```bash
-.venv/bin/python scripts/check_site.py URL
-.venv/bin/python scripts/workbook.py status RUN
-.venv/bin/python scripts/workbook.py build RUN
-.venv/bin/python scripts/workbook.py decide RUN --contact L001 --exclude L002
-.venv/bin/python scripts/workbook.py decisions RUN
-.venv/bin/python scripts/workbook.py pitches RUN
-.venv/bin/python scripts/workbook.py log RUN L001 --status Contacted --date 2027-01-05
-.venv/bin/python scripts/workbook.py due RUN
+bash scripts/run.sh check_site.py URL
+bash scripts/run.sh workbook.py status RUN
+bash scripts/run.sh workbook.py build RUN
+bash scripts/run.sh workbook.py decide RUN --contact L001 --exclude L002
+bash scripts/run.sh workbook.py decisions RUN
+bash scripts/run.sh workbook.py pitches RUN
+bash scripts/run.sh workbook.py log RUN L001 --status Contacted --date 2027-01-05
+bash scripts/run.sh workbook.py due RUN
 ```
 
 `RUN` is a folder such as `runs/dental-brooklyn-2027-01-05`. If `.venv` is missing, ask the user to run `bash setup.sh` (Mac or Linux) or `setup.ps1` (Windows). If a script reports an error, fix the cause. Never invent a value to pass a check.

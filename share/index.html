@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>What Lead Scout does</title>
+<meta name="claude:search" content="A short plain-language explainer of Lead Scout, a tool that finds local businesses with a weak online presence and drafts pitches to them. People read how it works in five steps, see an example lead on a 0 to 100 score scale, and learn what it will not do. Grey, black and orange, like a measuring instrument. Also: product one-pager, introduction.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#0b0b0c,#f1f2f3);--soft:light-dark(#4a4c50,#b4b7bc);--line:light-dark(#b3b6bb,#43464b);--hot:#ff4f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.in{max-width:1140px;margin:auto}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;font-weight:500;letter-spacing:-.02em;margin:0 0 18px;max-width:19ch;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,32px);line-height:1.15;font-weight:500;margin:0 0 24px}
+h3{font-size:19px;font-weight:600;margin:0 0 4px}
+p{margin:0;max-width:62ch}
+.soft{color:var(--soft)}
+.read{display:flex;flex-wrap:wrap;align-items:end;gap:10px 28px;margin-top:clamp(32px,5vw,56px)}
+.num{font-size:clamp(80px,13vw,136px);line-height:.85;font-weight:500;letter-spacing:-.05em}
+.read p{flex:1 1 260px}
+.scale{position:relative;height:74px;margin-top:26px;border-bottom:3px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 2%) bottom/100% 18px no-repeat}
+.scale i{position:absolute;left:79%;bottom:-10px;width:6px;height:84px;margin-left:-3px;background:var(--hot)}
+.zones{display:grid;grid-template-columns:45fr 25fr 30fr;margin-top:14px;font-weight:600}
+.zones span{border-left:1px solid var(--line);padding-left:8px}
+.zones small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.note{font-size:14px;margin-top:18px}
+ol,ul{list-style:none;margin:0;padding:0}
+li{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 28px}
+li.you{background:var(--hot);color:#0b0b0c;border:0;margin-inline:-16px;padding-inline:16px}
+li.you+li{border:0}
+.dark{background:#0b0b0c;color:#f1f2f3}
+.dark ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.dark li{display:block;border-color:#5a5d62}
+.dark p{color:#c3c6ca}
+@media(max-width:640px){li{grid-template-columns:minmax(0,1fr)}.dark ul{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>Lead Scout finds local businesses that could use your help</h1>
+<p>It's for people who sell websites, online booking and other digital services. You say what you sell and where. It finds businesses with real gaps online, checks them, and drafts a pitch to the ones you pick.</p>
+<div class="read"><div class="num">79</div>
+<p><b>A strong lead: a busy dental clinic with no online booking.</b><br><span class="soft">It's active, it fits what you sell, and it publishes a phone number.</span></p></div>
+<div class="scale" role="img" aria-label="Score scale from 0 to 100 with the example lead at 79, in the Strong zone"><i></i></div>
+<div class="zones"><span>Weak<small>Below 45</small></span><span>Medium<small>45 to 69</small></span><span>Strong<small>70 and up</small></span></div>
+<p class="note soft">Made-up example. A Strong lead also needs a confirmed major problem and good marks for activity, fit and contact details.</p>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="in">
+<h2>How it works</h2>
+<ol>
+<li><h3>You describe your target</h3><p>For example, dentists in Brooklyn. It also asks for your portfolio, so it knows what you offer.</p></li>
+<li><h3>It finds businesses</h3><p>AI agents search public listings and websites for real businesses that appear to be open.</p></li>
+<li><h3>It looks for problems, then double-checks</h3><p>No website, a broken site, no online booking, a thin social presence, or repeated complaints about things like missed calls. A separate agent then tries to prove each finding wrong.</p></li>
+<li class="you"><h3>You choose who to contact</h3><p>You get an Excel list with scores, reasons and source links. No pitch is written until you approve the lead.</p></li>
+<li><h3>It drafts the pitch</h3><p>Each approved business gets its own short message and a follow-up. You send them, and it tracks who is due a reminder.</p></li>
+</ol>
+</div></main>
+
+<section class="band dark"><div class="in">
+<h2>What it won't do</h2>
+<ul>
+<li><h3>Message anyone</h3><p>It only writes drafts. Sending is always up to you.</p></li>
+<li><h3>Present guesses as facts</h3><p>If something can't be confirmed, it's marked "Not verified".</p></li>
+<li><h3>Collect private details</h3><p>It's told to use only contact details the business has published.</p></li>
+</ul>
+<p style="margin-top:32px">Lead Scout runs inside Claude Code. It can make mistakes, so check a finding before you mention it to a business.</p>
+</div></section>
+</body>
+</html>
