@@ -85,6 +85,7 @@ def fetch(url):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")
     if len(sys.argv) != 2:
         sys.exit("Usage: check_site.py URL")
     url = sys.argv[1].strip()

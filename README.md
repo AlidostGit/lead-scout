@@ -1,64 +1,95 @@
-# Lead Scout: agentic workflow for Claude Code
+# Lead Scout
 
-A team of agents that finds businesses with weak digital presence, checks the evidence, and builds an Excel for you to review. It writes pitches only for the leads you approve.
+A team of AI agents for [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) that finds local businesses with a weak online presence, checks the evidence, and builds an Excel file for you to review. It drafts pitches only for the leads you approve. It never contacts anyone.
 
-## Set up on a Mac
+## How it works
 
-You need Claude Code and Python 3.9 or later.
+```mermaid
+flowchart LR
+  A[Intake] --> B[prospector]
+  B --> C[site-auditor]
+  B --> D[reputation-auditor]
+  C --> E[verifier]
+  D --> E
+  E --> F[Excel]
+  F --> G{You approve}
+  G --> H[pitch-writer]
+  H --> I[Follow-ups]
+```
 
-1. Double-click `lead-scout-workflow.zip` in Downloads to unzip it. Move the folder wherever you like.
-2. In Terminal, go to the folder and run the setup once:
-
-   ```bash
-   cd ~/Downloads/lead-scout-workflow
-   bash setup.sh
-   ```
-
-3. Start Claude Code **in that folder**, and accept the trust prompt:
-
-   ```bash
-   claude
-   ```
-
-4. Type `/find-leads`
-
-## The workflow
-
-| Stage | Who does it |
+| Stage | What happens |
 |---|---|
-| Asks about your portfolio, country, area and niche | Main Claude |
-| Finds real businesses, chains and franchises included | `prospector` |
-| Checks websites, booking and contact options | `site-auditor` |
-| Checks listings, activity and review themes | `reputation-auditor` |
-| Tries to disprove every finding, then scores | `verifier` |
-| Builds the Excel | Script |
-| **Chooses who to contact and who to exclude** | **You** |
-| Writes pitches for approved leads of any category | `pitch-writer` |
+| Intake | Asks about your services, then the area, niche and number of leads |
+| `prospector` | Finds real, open businesses |
+| `site-auditor` | Checks websites, booking and contact options |
+| `reputation-auditor` | Checks listings, activity and review themes |
+| `verifier` | Tries to disprove each finding, then scores the lead |
+| Script | Builds `leads.xlsx` |
+| **You** | Choose who to contact |
+| `pitch-writer` | Drafts a pitch and a follow-up for approved leads |
+
+## What makes a finding count
+
+- A verified problem needs a source link, what was seen and the date checked.
+- A site that blocks automated tools is marked "Not verified", not broken.
+- A review theme needs at least two separate reviews.
+
+## Requirements
+
+- Claude Code, with a plan or API key that can run it
+- Python 3.9 or later
+
+## Setup
+
+```bash
+git clone https://github.com/AlidostGit/lead-scout.git
+cd lead-scout
+```
+
+Mac or Linux:
+
+```bash
+bash setup.sh
+```
+
+Windows (PowerShell):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File setup.ps1
+```
+
+Then start `claude` in the folder, accept the trust prompt and type `/find-leads`.
 
 ## Commands
 
-- `/find-leads`: from questions to Excel. It can also continue an unfinished run.
-- `/write-pitches`: for example `/write-pitches contact L001 and L004, exclude L002`
-- `/follow-up`: for example `/follow-up I emailed L001 today`
+- `/find-leads` runs from intake to the Excel file, and resumes unfinished runs.
+- `/write-pitches contact L001 and L004, exclude L002` drafts pitches.
+- `/follow-up I emailed L001 today` records what happened and shows what is due.
 
-Results are in `runs/`. Nothing is ever sent to a business.
+## Try the Excel step with demo data
 
-## Good to know
-
-- **Permissions:** `.claude/settings.json` lets the agents search, open web pages and run the two scripts without asking each time. Remove lines there if you prefer to approve each one.
-- **Usage:** several agents run in parallel, so a run uses more of your Claude plan than a normal chat. Start with 5 to 10 leads.
-- **Google reviews** are hard to read through web search alone, so some items may say "Not verified". A maps or browser tool gives better data. If you connect one to Claude Code, add its tool name to the `tools:` line in `prospector.md` and `reputation-auditor.md`.
-- Save and close the Excel before running a command that updates it. Each update keeps the previous version as `leads.backup.xlsx`.
-- "No website found" means the searches found none. Check quickly before you pitch.
-- Check the cold-outreach rules of the country you are targeting.
-
-## Change how it works
-
-Edit the files in `.claude/agents/` to change an agent, `.claude/commands/` to change the steps, and `score()` in `scripts/workbook.py` to change the scoring. If you change the scoring, update `docs/formats.md` too.
-
-`examples/demo-run/` holds made-up data. To try the Excel step:
+All businesses in the demo are made up.
 
 ```bash
+mkdir -p runs
 cp -R examples/demo-run runs/demo
 .venv/bin/python scripts/workbook.py build runs/demo
 ```
+
+On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
+
+## Before you use it
+
+- `.claude/settings.json` lets the agents search, open web pages and run the two scripts without asking. Remove lines there to approve each one yourself.
+- Agents run in parallel and use more of your plan than a normal chat. Start with 5 to 10 leads.
+- Google reviews are hard to read through web search, so expect some "Not verified" results.
+- Check the cold-outreach and data protection rules of the country you target.
+- Your profile and leads are saved in `data/` and `runs/`, which git ignores.
+
+## Status
+
+The Excel step is tested on Linux with the demo data. A Chrome extension version is planned.
+
+## License
+
+[MIT](LICENSE)

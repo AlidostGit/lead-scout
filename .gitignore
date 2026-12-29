@@ -1,0 +1,9 @@
+# Your profile, leads and contact details stay on your machine
+data/
+runs/
+.venv/
+__pycache__/
+*.pyc
+*.xlsx
+.claude/settings.local.json
+.DS_Store

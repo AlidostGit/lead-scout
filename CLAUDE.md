@@ -37,7 +37,7 @@ Formats are in `docs/formats.md`. Lead IDs never change within a run.
 
 ## Scripts
 
-Always run from the project folder:
+Always run from the project folder. On Windows, use `.venv/Scripts/python.exe` wherever these instructions or an agent file say `.venv/bin/python`:
 
 ```bash
 .venv/bin/python scripts/check_site.py URL
@@ -50,4 +50,4 @@ Always run from the project folder:
 .venv/bin/python scripts/workbook.py due RUN
 ```
 
-`RUN` is a folder such as `runs/dental-brooklyn-2027-01-05`. If `.venv` is missing, ask the user to run `bash setup.sh`. If a script reports an error, fix the cause. Never invent a value to pass a check.
+`RUN` is a folder such as `runs/dental-brooklyn-2027-01-05`. If `.venv` is missing, ask the user to run `bash setup.sh` (Mac or Linux) or `setup.ps1` (Windows). If a script reports an error, fix the cause. Never invent a value to pass a check.
